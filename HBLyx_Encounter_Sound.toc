@@ -1,52 +1,34 @@
 ## Interface: 120105
 ## Title: |cff8788eeHBLyx_Encounter_Sound|r
-## Notes: A collections of features including Combat Indicator and Combat Timer, and more features are coming
+## Notes: A collections of features for raid and dungeon encounters
 ## Author: HBLyx
-## OptionalDeps: LibSharedMedia-3.0, AceConfig-3.0
-## Version: 4.3.2
+## OptionalDeps: LibSharedMedia-3.0
+## Version: 5.0.0
 ## SavedVariables: HBLyx_Encounter_Sound_DB
 ## IconTexture: Interface\AddOns\HBLyx_Encounter_Sound\Media\HBLyx.png
 ## Category: Boss Mods
 ## Category-zhCN: 首领模块
 
+# Libraries
 embeds.xml
 
-## Locales
-Locales\enUS.lua
-Locales\zhCN.lua
+# Locales
+Locales\locales.xml
 
-utilities.lua
-configure.lua
-core.lua
+# Core - must load before everything else
+Core\core.xml
+
+# Data
 data.lua
 
 # GUI library
 GUI\gui.xml
 
-# modules
-Modules\GossipHelper.lua
-Modules\EncounterSound.lua
-Modules\HighlightIcons.lua
-Modules\TimelineSkins.lua
-Modules\TextWarningSkins.lua
-Modules\AuraHelper.lua
-Modules\Countdown.lua
-Modules\Lura.lua
+# Modules
+Modules\modules.xml
 
-# handle configuration and options
-GUI.lua
-Configs\GossipHelper.lua
-Configs\EncounterSound.lua
-Configs\HighlightIcons.lua
-Configs\TimelineSkins.lua
-Configs\TextWarningSkins.lua
-Configs\AuraHelper.lua
-Configs\Countdown.lua
-Configs\Lura.lua
+# Config Panels & GUI
+Configs\configs.xml
 
-Configs\Profile.lua
-
-# developer use only
+# Developer
 developer.lua
-
-main.lua

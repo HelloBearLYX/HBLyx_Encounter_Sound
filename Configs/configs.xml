@@ -1,0 +1,12 @@
+<Ui xsi:schemaLocation="http://www.blizzard.com/wow/ui/..\FrameXML\UI.xsd">
+  <Script file="GUIUtility.lua"/>
+  <Script file="GossipHelper.lua"/>
+  <Script file="EncounterSound.lua"/>
+  <Script file="HighlightIcons.lua"/>
+  <Script file="TimelineSkins.lua"/>
+  <Script file="TextWarningSkins.lua"/>
+  <Script file="AuraHelper.lua"/>
+  <Script file="Countdown.lua"/>
+  <Script file="Lura.lua"/>
+  <Script file="Profile.lua"/>
+</Ui>
